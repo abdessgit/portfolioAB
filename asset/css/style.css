@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    background-image: url(../img/tiany.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    height: 100%;
+    font-family: 'Arial', sans-serif;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+.navbar{
+    position: fixed;
+}
+.content {
+    position: relative;
+    z-index: 2;
+}
+.page {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+.bio{
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    width: 70%;
+  
+}
+.page.main {
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: space-evenly;
+}
+.page.skills {
+    background: rgba(10, 10, 50, 0.3);
+    display: flex;
+    justify-content: space-evenly;
+}
+.page.projects {
+    background: rgba(50, 10, 10, 0.3);
+    display: flex;
+    justify-content: space-evenly;
+}
+.page.contact {
+    background: rgba(10, 50, 10, 0.3);
+}
+
+h1 {
+    font-size: 4em;
+    margin-bottom: 20px;
+}
+h2 {
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+p {
+    font-size: 1.2em;
+}
+.skill-list,
+.project-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+     animation: defile 12s linear infinite;
+}
+.skill-list span,
+.project {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold; 
+}
+
+@keyframes defile {
+    0%   { transform: translateX(100%); }   
+    100% { transform: translateX(-80vw); }    
+}
+.transpasrent{
+    background-color: transparent!important;
+    color: white!important;
+}
+.lien-reseua{
+    position: absolute;
+    bottom: 1px;
+}
+.pied-page{
+    display: flex;
+    justify-content: space-around; 
+}
+/*******. Animation **********/
+
+.skillgauche.animation {
+    animation: gaucheDroit 4s both;
+    opacity: 1;
+}
+
+.skillDroit.animation {
+    animation: droitegauche 4s both;
+    opacity: 1;
+}
+
+.skillgauche{
+    animation: gaucheDroit 4s both;
+    -webkit-animation: gaucheDroit 4s both;
+}
+@keyframes gaucheDroit {
+    0%{
+        transform: translateX(-800px);
+        
+    }
+    100%{
+        transform: translate(0px);
+    }
+}
+
+.skillDroit{
+    animation: droitegauche 4s both;
+    -webkit-animation: droitegauche 4s both;
+}
+@keyframes droitegauche {
+    0%{
+        transform: translateX(800px);
+        
+    }
+    100%{
+        transform: translate(0px);
+    }
+}
+.btn-clignote button{
+    background: rgba(255, 255, 255, 0.2);
+    padding: 15px 20px;
+    border-radius: 50%;
+    font-weight: bold;
+    animation: clignote 1s infinite;
+}
+@keyframes clignote {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+/*******.  fin animations *************/
+.banner{
+   position: fixed;
+   top: 0;
+   width: 70%; 
+   background-color: red;
+    visibility: hidden;
+   z-index: 1200;
+}

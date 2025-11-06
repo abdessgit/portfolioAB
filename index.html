@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Abdesslam</title>
+    <!--<link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">-->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="asset/css/style.css">
+</head>
+
+<body>
+
+    <canvas id="background"></canvas>
+    <div class="content">
+        <nav class="navbar navbar-expand-lg ">
+            <div class="container-fluid">
+                <a class="navbar-brand transpasrent" href="#accueil">A.B</a>
+                <button class="navbar-toggler transpasrent" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon transpasrent"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link transpasrent" aria-current="page" href="#accueil">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link transpasrent" href="#competences">Compétences</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link transpasrent" href="#Projets">Projets</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link transpasrent" href="#Contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="col-lg-6 mx-auto">
+            <div class="banner">
+                <div>
+                    <h5>Titre images</h5>
+                </div>
+                <button class="btnclosed btn btn-danger">Accepter</button>
+            </div>
+        </div>
+        <section class="page main" id="accueil">
+            <h1 class="skillgauche">Abdesslam Bouzaroura</h1>
+            <p class="skillDroit">Développeur Fullstack | Web & Mobile</p>
+            <p class="bio mx-auto">
+                Passionné par le développement web et mobile, je conçois des applications modernes,
+                performantes et centrées sur l’expérience utilisateur.
+                J’aime transformer des idées en solutions concrètes, du concept jusqu’à la mise en ligne.
+            </p>
+            <div class="btn-clignote">
+                <button>↓</button>
+            </div>
+        </section>
+        <section class="page skills" id="competences">
+            <h2>Mes compétences</h2>
+            <p id="texSection" class="bio mx-auto">
+                Voici les technologies que j’utilise pour concevoir des applications modernes et efficaces :
+            </p>
+
+            <div class="skill-list">
+                <span class="btn-clignote">HTML/CSS</span>
+                <span class="btn-clignote">JavaScript</span>
+                <span class="btn-clignote">Node.js</span>
+                <span class="btn-clignote">SQL</span>
+                <span class="btn-clignote">PHP</span>
+                <span class="btn-clignote">React.js</span>
+                <span class="btn-clignote">Node.js</span>
+            </div>
+
+        </section>
+        <section class="page projects" id="Projets">
+            <h2>Projets récents</h2>
+
+            <div class="project-list">
+                <div class="project">Pendu</div>
+                <div class="project">le just Prix</div>
+                <div class="project">Champ Email</div>
+            </div>
+
+        </section>
+        <section class="page contact" id="Contact">
+            <div class="col-lg-6 ">
+                <div class="col-lg-6 mx-auto">
+                    <label for="exampleFormControlInput1" class="form-label ">Nom</label>
+                    <input type="text" class="form-control transpasrent" id="name" placeholder="name">
+                </div>
+                <div class="col-lg-6 mx-auto">
+                    <label for="exampleFormControlInput1" class="form-label ">Adresse Email</label>
+                    <input type="email" class="form-control transpasrent" id="Email" placeholder="name@example.com">
+                </div>
+                <div class="col-lg-6 mx-auto">
+                    <label for="exampleFormControlTextarea1" class="form-label ">Message</label>
+                    <textarea class="form-control transpasrent" id="Textarea" rows="5"></textarea>
+                </div>
+            </div>
+            <div class="col-lg-6 lien-reseua">
+                <footer class="pied-page">
+                    <i class="fa-brands fa-linkedin fa-3x"></i>
+                    <i class="fa-brands fa-tiktok fa-3x"></i>
+                    <i class="fa-brands fa-instagram fa-3x"></i>
+                    <i class="fa-brands fa-square-facebook fa-3x"></i>
+                </footer>
+            </div>
+        </section>
+    </div>
+    <script src="asset/js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/8ec23363a1.js" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</body>
+
+</html>
